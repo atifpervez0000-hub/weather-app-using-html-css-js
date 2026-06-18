@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <title>Weather App</title>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Search -->
+        <div class="search">
+
+            <input type="text" placeholder="Enter City Name" spellcheck="false">
+
+            <button>
+                <i class="fa fa-search"></i>
+            </button>
+
+        </div>
+
+        <!-- Weather -->
+        <div class="weather">
+
+            <img src="weather1.png" class="weather-icon" alt="Weather Icon">
+
+            <h1 class="temp">22°C</h1>
+
+            <h2 class="city">Karachi</h2>
+
+            <!-- Details -->
+            <div class="Details">
+
+                <!-- Humidity -->
+                <div class="col">
+
+                    <img src="humidity.png" alt="Humidity Icon">
+
+                    <div class="info">
+                        <p class="humidity">50%</p>
+                        <p>Humidity</p>
+                    </div>
+
+                </div>
+
+                <!-- Wind -->
+                <div class="col">
+
+                    <img src="wind.png" alt="Wind Icon">
+
+                    <div class="info">
+                        <p class="wind">15 km/h</p>
+                        <p>Wind Speed</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
